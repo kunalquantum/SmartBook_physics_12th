@@ -3,7 +3,7 @@ export function TopBar({ query, onQueryChange, chapterCount, topicCount }) {
     <header className="topbar">
       <div>
         <p className="eyebrow">Interactive knowledge graph</p>
-        <h2>Chapter -> Topic -> Subtopic -> Simulator</h2>
+        <h2>Chapter {"->"} Topic {"->"} Subtopic {"->"} Simulator</h2>
       </div>
 
       <div className="topbar-tools">
